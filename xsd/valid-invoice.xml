@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice xmlns="https://example.com/invoice">
+  <number>INV-1001</number>
+  <issueDate>2026-01-15</issueDate>
+  <seller>Smart Monkey Supplies</seller>
+  <buyer>Example Buyer LLC</buyer>
+  <currency>USD</currency>
+  <lines>
+    <line id="1">
+      <description>XML validation service</description>
+      <quantity>10</quantity>
+      <unitPrice>12.50</unitPrice>
+      <lineTotal>125.00</lineTotal>
+    </line>
+    <line id="2">
+      <description>EDI mapping review</description>
+      <quantity>4</quantity>
+      <unitPrice>25.00</unitPrice>
+      <lineTotal>100.00</lineTotal>
+    </line>
+  </lines>
+  <total>225.00</total>
+</invoice>
